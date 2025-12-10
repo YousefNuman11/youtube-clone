@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Yusef Alnuman" />
+    <meta name="description" content="Reviweing HTML" />
+    <title>Grid Practice</title>
+    <link rel="icon" href="./HTML5.png" type="image/x-icon" />
+    <style></style>
+  </head>
+  <body style="padding-bottom: 1000px;">
+    <div style="display: grid; grid-template-columns: 100px 100px 100px 100px">
+      <div style="background-color: blue">div 1</div>
+      <div style="background-color: red">div 2</div>
+      <div style="background-color: blueviolet">div 3</div>
+      <div style="background-color: darkgoldenrod">div 4</div>
+    </div>
+
+    <div
+      style="
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: 100px 100px 200px 200px;
+      "
+    >
+      <div style="background-color: blue">div 1</div>
+      <div style="background-color: red">div 2</div>
+      <div style="background-color: blueviolet">div 3</div>
+      <div style="background-color: darkgoldenrod">div 4</div>
+    </div>
+
+    <div
+      style="
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: 1fr  1fr 1fr;
+        column-gap: 20px;
+        row-gap: 40px;
+      "
+    >
+      <div style="background-color: blue;  height: 200px;">div 1</div>
+      <div style="background-color: red; height: 200px;" >div 2</div>
+      <div style="background-color: blue; height: 200px;">div 3</div>
+      <div style="background-color: red; height: 200px;" >div 2</div>
+      <div style="background-color: blue;  height: 200px;">div 1</div>
+      <div style="background-color: red; height: 200px;" >div 2</div>
+    </div>
+  </body>
+</html>
